@@ -1,6 +1,8 @@
 import { redirect } from 'next/navigation';
 import { headers } from 'next/headers';
 
+export const dynamic = 'force-dynamic';
+
 const locales = ['en', 'ja', 'es', 'zh-CN', 'ko'];
 
 export default async function RootPage() {

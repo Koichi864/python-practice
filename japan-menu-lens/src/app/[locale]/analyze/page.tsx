@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useCallback, useEffect } from 'react';
+import { useState, useCallback, useEffect, Suspense } from 'react';
 import { useTranslations } from 'next-intl';
 import { useSearchParams, useRouter, useParams } from 'next/navigation';
 import Header from '@/components/layout/Header';
@@ -17,7 +17,7 @@ import type { MenuAnalysis } from '@/types/menu';
 
 type Stage = 'upload' | 'preview' | 'analyzing';
 
-export default function AnalyzePage() {
+function AnalyzeContent() {
   const t = useTranslations('upload');
   const tErrors = useTranslations('errors');
   const params = useParams();
@@ -198,5 +198,13 @@ export default function AnalyzePage() {
         )}
       </main>
     </div>
+  );
+}
+
+export default function AnalyzePage() {
+  return (
+    <Suspense>
+      <AnalyzeContent />
+    </Suspense>
   );
 }
