@@ -1,0 +1,221 @@
+{
+  "app": {
+    "name": "Japan Menu Lens",
+    "tagline": "Understand Japanese menus with one photo.",
+    "description": "Point your camera at any Japanese menu and get instant translations with ingredient and allergen info."
+  },
+  "nav": {
+    "home": "Home",
+    "history": "History",
+    "favorites": "Favorites",
+    "settings": "Settings",
+    "privacy": "Privacy"
+  },
+  "home": {
+    "cameraButton": "Take a Photo",
+    "uploadButton": "Choose from Gallery",
+    "sampleButton": "Try with Sample Image",
+    "dietarySettings": "Set Dietary Preferences",
+    "safetyNotice": "Safety Notice",
+    "safetyNoticeText": "This app provides AI-generated estimates only. Always confirm with restaurant staff if you have allergies or dietary restrictions.",
+    "historyLink": "View Analysis History",
+    "recentAnalyses": "Recent Analyses"
+  },
+  "upload": {
+    "title": "Select or Capture Menu",
+    "supportedFormats": "Supported formats: JPEG, PNG, WebP",
+    "maxSize": "Max file size: 8MB",
+    "retake": "Retake",
+    "rotate": "Rotate",
+    "analyze": "Analyze Menu",
+    "preview": "Image Preview",
+    "errors": {
+      "noFile": "No image selected. Please take a photo or choose an image.",
+      "invalidFormat": "Unsupported file format. Please use JPEG, PNG, or WebP.",
+      "tooLarge": "File is too large. Maximum size is 8MB.",
+      "blurry": "The image appears blurry. Please try taking a clearer photo.",
+      "dark": "The image is too dark. Please try in better lighting."
+    }
+  },
+  "analysis": {
+    "steps": {
+      "validating": "Validating image...",
+      "reading": "Reading Japanese text...",
+      "analyzing": "Analyzing dishes...",
+      "checkingDietary": "Checking dietary restrictions...",
+      "translating": "Translating..."
+    },
+    "cancel": "Cancel",
+    "backHome": "Back to Home"
+  },
+  "result": {
+    "title": "Analysis Results",
+    "originalText": "Original Japanese",
+    "confidence": {
+      "high": "High confidence",
+      "medium": "Medium confidence",
+      "low": "Low confidence — please verify"
+    },
+    "dishName": "Dish Name",
+    "pronunciation": "Pronunciation",
+    "description": "Description",
+    "ingredients": "Main Ingredients",
+    "preparation": "Preparation Method",
+    "flavor": "Flavor Profile",
+    "spiceLevel": "Spice Level",
+    "temperature": "Serving Temperature",
+    "price": "Price",
+    "dietary": "Dietary Compatibility",
+    "allergens": "Possible Allergens",
+    "rawIngredients": "May Contain Raw Ingredients",
+    "staffVerify": "Ask Staff to Verify",
+    "addFavorite": "Save to Favorites",
+    "viewOcr": "View OCR Text",
+    "noItems": "No menu items detected. Please try a clearer image.",
+    "dietaryStatus": {
+      "likely-compatible": "Likely Compatible",
+      "likely-incompatible": "Likely Incompatible",
+      "uncertain": "Uncertain — please confirm",
+      "unknown": "Unknown — please confirm"
+    },
+    "allergenLikelihood": {
+      "high": "Likely contains",
+      "medium": "May contain",
+      "low": "Possibly contains",
+      "unknown": "Unknown"
+    },
+    "spiceLevels": {
+      "none": "Not spicy",
+      "mild": "Mild",
+      "medium": "Medium",
+      "hot": "Hot",
+      "very-hot": "Very hot",
+      "unknown": "Unknown"
+    },
+    "temperatures": {
+      "hot": "Hot dish",
+      "cold": "Cold dish",
+      "room": "Room temperature",
+      "unknown": "Unknown"
+    },
+    "aiEstimate": "AI Estimate",
+    "verifyWithStaff": "Always verify with restaurant staff"
+  },
+  "dietary": {
+    "title": "Dietary Preferences",
+    "none": "No restrictions",
+    "vegetarian": "Vegetarian",
+    "vegan": "Vegan",
+    "halal": "Halal-friendly",
+    "noPork": "No Pork",
+    "noBeef": "No Beef",
+    "noSeafood": "No Seafood",
+    "noEgg": "No Egg",
+    "noDairy": "No Dairy",
+    "noGluten": "No Gluten",
+    "noAlcohol": "No Alcohol",
+    "other": "Other"
+  },
+  "allergens": {
+    "title": "Allergies",
+    "egg": "Egg",
+    "milk": "Milk / Dairy",
+    "wheat": "Wheat",
+    "buckwheat": "Buckwheat (Soba)",
+    "peanut": "Peanut",
+    "shrimp": "Shrimp",
+    "crab": "Crab",
+    "walnut": "Walnut",
+    "soy": "Soy",
+    "sesame": "Sesame",
+    "fish": "Fish",
+    "shellfish": "Shellfish",
+    "treeNuts": "Tree Nuts",
+    "alcohol": "Alcohol",
+    "gelatin": "Gelatin",
+    "other": "Other"
+  },
+  "staffCard": {
+    "title": "Show to Restaurant Staff",
+    "subtitle": "Show this screen to the staff",
+    "copyButton": "Copy",
+    "shareButton": "Share",
+    "fullscreenButton": "Fullscreen",
+    "speakButton": "Read Aloud",
+    "copied": "Copied!"
+  },
+  "disclaimer": {
+    "title": "Important Notice",
+    "text": "This service provides AI-generated estimates and does not guarantee ingredients, food safety, or the absence of allergens. If you have food allergies or religious dietary requirements, always confirm directly with the restaurant staff.",
+    "allergyWarning": "If you have a severe allergy, do not rely solely on this analysis.",
+    "imagePrivacy": "Please ensure photography is permitted in this establishment."
+  },
+  "history": {
+    "title": "Analysis History",
+    "empty": "No analysis history yet.",
+    "delete": "Delete",
+    "deleteAll": "Delete All",
+    "storageNotice": "History is stored only on this device.",
+    "retentionNotice": "History is kept until manually deleted.",
+    "confirmDeleteAll": "Delete all history? This cannot be undone."
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "No favorites saved yet.",
+    "remove": "Remove",
+    "savedAt": "Saved"
+  },
+  "ocr": {
+    "title": "Detected Text",
+    "edit": "Edit Text",
+    "reanalyze": "Re-analyze",
+    "copyAll": "Copy All",
+    "translationTitle": "Full Translation"
+  },
+  "errors": {
+    "noJapanese": "No Japanese text detected. Please try a clearer photo of a Japanese menu.",
+    "noDishes": "Could not identify any dishes. Please try a different image.",
+    "apiUnavailable": "Analysis service is temporarily unavailable. Please try again later.",
+    "invalidResponse": "Received an invalid response. Please try again.",
+    "networkError": "Network connection error. Please check your connection.",
+    "timeout": "Analysis timed out. Please try again.",
+    "storageFull": "Storage is full. Please delete some history items.",
+    "retry": "Try Again",
+    "chooseAnother": "Choose Another Image"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "imageHandling": "Image Handling",
+    "imageHandlingText": "Images are sent to our server for analysis only and are not stored after processing.",
+    "exifRemoval": "GPS/location data (EXIF) is removed from images before transmission.",
+    "localData": "History and favorites are stored only on this device.",
+    "noPersonalData": "We do not collect or store personal information.",
+    "photographyWarning": "Please obtain permission before photographing in restaurants."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "dietary": "Dietary Preferences",
+    "allergens": "Allergen Alerts",
+    "clearData": "Clear All Data",
+    "about": "About"
+  },
+  "mock": {
+    "badge": "Demo Mode",
+    "notice": "AI API not configured. Showing sample data."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "yes": "Yes",
+    "no": "No",
+    "unknown": "Unknown",
+    "aiEstimate": "AI Estimate — Not guaranteed"
+  }
+}

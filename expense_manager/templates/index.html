@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>支出ノート</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <p class="eyebrow">MY EXPENSE JOURNAL</p>
+      <h1>支出ノート</h1>
+      <p>毎日の支出を、かんたんに記録して振り返る。</p>
+    </div>
+  </header>
+
+  <main class="layout">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="messages" aria-live="polite">
+          {% for category, message in messages %}
+            <p class="message message--{{ category }}">{{ message }}</p>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    <section class="card entry-card">
+      <div class="section-heading">
+        <p class="eyebrow">NEW ENTRY</p>
+        <h2>支出を記録</h2>
+      </div>
+      <form action="{{ url_for('add_expense') }}" method="post" class="expense-form">
+        <label>
+          日付
+          <input type="date" name="spent_on" value="{{ today }}" required>
+        </label>
+        <label>
+          カテゴリ
+          <select name="category" required>
+            {% for category in categories %}
+              <option value="{{ category }}">{{ category }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label>
+          金額
+          <span class="amount-input">
+            <span>¥</span>
+            <input type="number" name="amount" min="1" step="1" placeholder="1,200" required>
+          </span>
+        </label>
+        <label class="form-wide">
+          メモ
+          <input type="text" name="note" maxlength="100" placeholder="例：駅前でランチ">
+        </label>
+        <button class="primary-button form-wide" type="submit">記録する</button>
+      </form>
+    </section>
+
+    <section class="summary-grid" aria-label="月間サマリー">
+      <article class="card total-card">
+        <p class="eyebrow">MONTHLY TOTAL</p>
+        <div class="total-row">
+          <div>
+            <p class="muted">{{ selected_month.replace("-", "年") }}月の支出</p>
+            <strong>¥{{ "{:,}".format(total) }}</strong>
+          </div>
+          <form method="get">
+            <label class="month-label">
+              表示月
+              <input type="month" name="month" value="{{ selected_month }}" onchange="this.form.submit()">
+            </label>
+          </form>
+        </div>
+      </article>
+
+      <article class="card category-card">
+        <p class="eyebrow">BY CATEGORY</p>
+        <h2>カテゴリ別</h2>
+        {% if category_totals %}
+          <ul class="category-list">
+            {% for item in category_totals %}
+              <li>
+                <span>{{ item["category"] }}</span>
+                <strong>¥{{ "{:,}".format(item["total"]) }}</strong>
+                <span class="bar">
+                  <span style="width: {{ (item['total'] / total * 100) | round }}%"></span>
+                </span>
+              </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p class="empty-small">データが入ると内訳を表示します。</p>
+        {% endif %}
+      </article>
+    </section>
+
+    <section class="card history-card">
+      <div class="section-heading history-heading">
+        <div>
+          <p class="eyebrow">HISTORY</p>
+          <h2>支出履歴</h2>
+        </div>
+        <span class="count">{{ expenses|length }}件</span>
+      </div>
+
+      {% if expenses %}
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>日付</th>
+                <th>カテゴリ</th>
+                <th>メモ</th>
+                <th class="numeric">金額</th>
+                <th><span class="visually-hidden">操作</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for expense in expenses %}
+                <tr>
+                  <td>{{ expense["spent_on"].replace("-", "/") }}</td>
+                  <td><span class="category-pill">{{ expense["category"] }}</span></td>
+                  <td class="note">{{ expense["note"] or "—" }}</td>
+                  <td class="numeric amount">¥{{ "{:,}".format(expense["amount"]) }}</td>
+                  <td>
+                    <form action="{{ url_for('delete_expense', expense_id=expense['id']) }}" method="post">
+                      <input type="hidden" name="month" value="{{ selected_month }}">
+                      <button class="delete-button" type="submit" aria-label="{{ expense['note'] or expense['category'] }}を削除" onclick="return confirm('この支出を削除しますか？')">削除</button>
+                    </form>
+                  </td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      {% else %}
+        <div class="empty-state">
+          <span>¥</span>
+          <h3>まだ支出がありません</h3>
+          <p>上のフォームから最初の支出を記録しましょう。</p>
+        </div>
+      {% endif %}
+    </section>
+  </main>
+</body>
+</html>

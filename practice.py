@@ -5,7 +5,3 @@ age = 33
 
 print(name)
 print(age)
-
-git add .
-git commit -m "today practice"
-git push

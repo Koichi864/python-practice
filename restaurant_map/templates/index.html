@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南行徳 レストランマップ</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div id="sidebar">
+    <div id="sidebar-header">
+      <h1>🍜 南行徳グルメマップ</h1>
+      <p id="count-label">読み込み中...</p>
+    </div>
+
+    <div id="filter-section">
+      <input id="search-input" type="text" placeholder="店名で検索..." />
+      <div id="category-filters">
+        <button class="filter-btn active" data-type="all">すべて</button>
+        <button class="filter-btn" data-type="restaurant">レストラン</button>
+        <button class="filter-btn" data-type="cafe">カフェ</button>
+        <button class="filter-btn" data-type="fast_food">ファストフード</button>
+        <button class="filter-btn" data-type="bar">バー/パブ</button>
+      </div>
+    </div>
+
+    <div id="list-container">
+      <ul id="restaurant-list"></ul>
+    </div>
+
+    <div id="sidebar-footer">
+      <button id="refresh-btn">データ更新</button>
+      <span id="data-source">データ: OpenStreetMap</span>
+    </div>
+  </div>
+
+  <div id="map"></div>
+
+  <div id="detail-panel" class="hidden">
+    <button id="close-detail">✕</button>
+    <h2 id="detail-name"></h2>
+    <div id="detail-body"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

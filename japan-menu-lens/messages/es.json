@@ -1,0 +1,221 @@
+{
+  "app": {
+    "name": "Japan Menu Lens",
+    "tagline": "Comprenda los menús japoneses con una sola foto.",
+    "description": "Apunte su cámara a cualquier menú japonés y obtenga traducción instantánea con información de ingredientes y alérgenos."
+  },
+  "nav": {
+    "home": "Inicio",
+    "history": "Historial",
+    "favorites": "Favoritos",
+    "settings": "Configuración",
+    "privacy": "Privacidad"
+  },
+  "home": {
+    "cameraButton": "Fotografiar el menú",
+    "uploadButton": "Seleccionar una foto",
+    "sampleButton": "Probar con imagen de ejemplo",
+    "dietarySettings": "Configurar restricciones alimentarias",
+    "safetyNotice": "Aviso de seguridad",
+    "safetyNoticeText": "Esta aplicación ofrece únicamente estimaciones generadas por inteligencia artificial. Si tiene alergias o restricciones alimentarias, confirme siempre con el personal del establecimiento.",
+    "historyLink": "Ver historial de análisis",
+    "recentAnalyses": "Análisis recientes"
+  },
+  "upload": {
+    "title": "Seleccionar o fotografiar el menú",
+    "supportedFormats": "Formatos admitidos: JPEG, PNG, WebP",
+    "maxSize": "Tamaño máximo: 8 MB",
+    "retake": "Volver a fotografiar",
+    "rotate": "Rotar",
+    "analyze": "Analizar el menú",
+    "preview": "Vista previa de la imagen",
+    "errors": {
+      "noFile": "No se ha seleccionado ninguna imagen. Por favor, tome una foto o elija una imagen.",
+      "invalidFormat": "Formato de archivo no compatible. Por favor, utilice JPEG, PNG o WebP.",
+      "tooLarge": "El archivo es demasiado grande. El tamaño máximo es de 8 MB.",
+      "blurry": "La imagen parece borrosa. Por favor, intente tomar una foto más nítida.",
+      "dark": "La imagen es demasiado oscura. Por favor, intente en un lugar con mejor iluminación."
+    }
+  },
+  "analysis": {
+    "steps": {
+      "validating": "Verificando la imagen...",
+      "reading": "Leyendo el texto en japonés...",
+      "analyzing": "Analizando los platos...",
+      "checkingDietary": "Verificando restricciones alimentarias...",
+      "translating": "Traduciendo..."
+    },
+    "cancel": "Cancelar",
+    "backHome": "Volver al inicio"
+  },
+  "result": {
+    "title": "Resultados del análisis",
+    "originalText": "Texto original en japonés",
+    "confidence": {
+      "high": "Confianza alta",
+      "medium": "Confianza media",
+      "low": "Confianza baja — por favor, verifique"
+    },
+    "dishName": "Nombre del plato",
+    "pronunciation": "Pronunciación",
+    "description": "Descripción",
+    "ingredients": "Ingredientes principales",
+    "preparation": "Método de preparación",
+    "flavor": "Perfil de sabor",
+    "spiceLevel": "Nivel de picante",
+    "temperature": "Temperatura de servicio",
+    "price": "Precio",
+    "dietary": "Compatibilidad con restricciones alimentarias",
+    "allergens": "Posibles alérgenos",
+    "rawIngredients": "Puede contener ingredientes crudos",
+    "staffVerify": "Solicitar verificación al personal",
+    "addFavorite": "Guardar en favoritos",
+    "viewOcr": "Ver texto OCR",
+    "noItems": "No se detectaron elementos del menú. Por favor, intente con una imagen más nítida.",
+    "dietaryStatus": {
+      "likely-compatible": "Probablemente compatible",
+      "likely-incompatible": "Probablemente incompatible",
+      "uncertain": "Incierto — por favor, confirme",
+      "unknown": "Desconocido — por favor, confirme"
+    },
+    "allergenLikelihood": {
+      "high": "Probablemente contiene",
+      "medium": "Puede contener",
+      "low": "Posiblemente contiene",
+      "unknown": "Desconocido"
+    },
+    "spiceLevels": {
+      "none": "No picante",
+      "mild": "Suave",
+      "medium": "Medio",
+      "hot": "Picante",
+      "very-hot": "Muy picante",
+      "unknown": "Desconocido"
+    },
+    "temperatures": {
+      "hot": "Plato caliente",
+      "cold": "Plato frío",
+      "room": "Temperatura ambiente",
+      "unknown": "Desconocido"
+    },
+    "aiEstimate": "Estimación de IA",
+    "verifyWithStaff": "Confirme siempre con el personal del establecimiento"
+  },
+  "dietary": {
+    "title": "Restricciones alimentarias",
+    "none": "Sin restricciones",
+    "vegetarian": "Vegetariano",
+    "vegan": "Vegano",
+    "halal": "Apto para halal",
+    "noPork": "Sin cerdo",
+    "noBeef": "Sin carne de res",
+    "noSeafood": "Sin mariscos",
+    "noEgg": "Sin huevo",
+    "noDairy": "Sin lácteos",
+    "noGluten": "Sin gluten",
+    "noAlcohol": "Sin alcohol",
+    "other": "Otro"
+  },
+  "allergens": {
+    "title": "Alergias",
+    "egg": "Huevo",
+    "milk": "Leche / Lácteos",
+    "wheat": "Trigo",
+    "buckwheat": "Trigo sarraceno (Soba)",
+    "peanut": "Cacahuate / Maní",
+    "shrimp": "Camarón / Gamba",
+    "crab": "Cangrejo",
+    "walnut": "Nuez",
+    "soy": "Soja",
+    "sesame": "Sésamo",
+    "fish": "Pescado",
+    "shellfish": "Mariscos de concha",
+    "treeNuts": "Frutos secos",
+    "alcohol": "Alcohol",
+    "gelatin": "Gelatina",
+    "other": "Otro"
+  },
+  "staffCard": {
+    "title": "Mostrar al personal del establecimiento",
+    "subtitle": "Muestre esta pantalla al personal del establecimiento",
+    "copyButton": "Copiar",
+    "shareButton": "Compartir",
+    "fullscreenButton": "Pantalla completa",
+    "speakButton": "Leer en voz alta",
+    "copied": "¡Copiado!"
+  },
+  "disclaimer": {
+    "title": "Aviso importante",
+    "text": "Este servicio ofrece estimaciones generadas por inteligencia artificial y no garantiza los ingredientes, la seguridad alimentaria ni la ausencia de alérgenos. Si tiene alergias alimentarias o restricciones religiosas, confirme siempre la información directamente con el personal del establecimiento.",
+    "allergyWarning": "Si tiene una alergia grave, no confíe únicamente en este análisis.",
+    "imagePrivacy": "Por favor, asegúrese de que está permitido fotografiar en este establecimiento."
+  },
+  "history": {
+    "title": "Historial de análisis",
+    "empty": "Aún no hay historial de análisis.",
+    "delete": "Eliminar",
+    "deleteAll": "Eliminar todo",
+    "storageNotice": "El historial se almacena únicamente en este dispositivo.",
+    "retentionNotice": "El historial se conserva hasta que se elimine manualmente.",
+    "confirmDeleteAll": "¿Eliminar todo el historial? Esta acción no se puede deshacer."
+  },
+  "favorites": {
+    "title": "Favoritos",
+    "empty": "Aún no hay favoritos guardados.",
+    "remove": "Eliminar",
+    "savedAt": "Guardado el"
+  },
+  "ocr": {
+    "title": "Texto detectado",
+    "edit": "Editar texto",
+    "reanalyze": "Volver a analizar",
+    "copyAll": "Copiar todo",
+    "translationTitle": "Traducción completa"
+  },
+  "errors": {
+    "noJapanese": "No se detectó texto en japonés. Por favor, intente con una foto más nítida de un menú japonés.",
+    "noDishes": "No se pudieron identificar platos. Por favor, intente con una imagen diferente.",
+    "apiUnavailable": "El servicio de análisis no está disponible temporalmente. Por favor, inténtelo más tarde.",
+    "invalidResponse": "Se recibió una respuesta no válida. Por favor, inténtelo de nuevo.",
+    "networkError": "Error de conexión de red. Por favor, verifique su conexión.",
+    "timeout": "El análisis expiró. Por favor, inténtelo de nuevo.",
+    "storageFull": "El almacenamiento está lleno. Por favor, elimine algunos elementos del historial.",
+    "retry": "Intentar de nuevo",
+    "chooseAnother": "Elegir otra imagen"
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "imageHandling": "Manejo de imágenes",
+    "imageHandlingText": "Las imágenes se envían a nuestro servidor únicamente para su análisis y no se almacenan tras el procesamiento.",
+    "exifRemoval": "Los datos de GPS/ubicación (EXIF) se eliminan de las imágenes antes de su transmisión.",
+    "localData": "El historial y los favoritos se almacenan únicamente en este dispositivo.",
+    "noPersonalData": "No recopilamos ni almacenamos información personal.",
+    "photographyWarning": "Por favor, obtenga permiso antes de fotografiar en restaurantes."
+  },
+  "settings": {
+    "title": "Configuración",
+    "language": "Idioma",
+    "dietary": "Restricciones alimentarias",
+    "allergens": "Alertas de alérgenos",
+    "clearData": "Borrar todos los datos",
+    "about": "Acerca de"
+  },
+  "mock": {
+    "badge": "Modo demo",
+    "notice": "API de IA no configurada. Se muestran datos de ejemplo."
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "close": "Cerrar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "done": "Listo",
+    "yes": "Sí",
+    "no": "No",
+    "unknown": "Desconocido",
+    "aiEstimate": "Estimación de IA — Sin garantía"
+  }
+}

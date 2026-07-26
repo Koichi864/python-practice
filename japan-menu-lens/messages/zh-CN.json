@@ -1,0 +1,221 @@
+{
+  "app": {
+    "name": "Japan Menu Lens",
+    "tagline": "拍一张照片，读懂日本菜单。",
+    "description": "将相机对准日本菜单，即可获得即时翻译、食材和过敏原信息。"
+  },
+  "nav": {
+    "home": "首页",
+    "history": "历史记录",
+    "favorites": "收藏",
+    "settings": "设置",
+    "privacy": "隐私政策"
+  },
+  "home": {
+    "cameraButton": "拍摄菜单",
+    "uploadButton": "从相册选择",
+    "sampleButton": "使用示例图片体验",
+    "dietarySettings": "设置饮食偏好",
+    "safetyNotice": "安全提示",
+    "safetyNoticeText": "本应用仅提供AI生成的估计结果。如您有过敏症或饮食限制，请务必向餐厅工作人员确认。",
+    "historyLink": "查看分析历史",
+    "recentAnalyses": "最近的分析"
+  },
+  "upload": {
+    "title": "选择或拍摄菜单",
+    "supportedFormats": "支持格式：JPEG、PNG、WebP",
+    "maxSize": "最大文件大小：8MB",
+    "retake": "重新拍摄",
+    "rotate": "旋转",
+    "analyze": "分析菜单",
+    "preview": "图片预览",
+    "errors": {
+      "noFile": "未选择图片，请拍照或选择一张图片。",
+      "invalidFormat": "不支持的文件格式，请使用 JPEG、PNG 或 WebP。",
+      "tooLarge": "文件过大，最大尺寸为 8MB。",
+      "blurry": "图片模糊，请尝试拍摄更清晰的照片。",
+      "dark": "图片太暗，请在光线更好的地方拍摄。"
+    }
+  },
+  "analysis": {
+    "steps": {
+      "validating": "正在验证图片...",
+      "reading": "正在识别日文文字...",
+      "analyzing": "正在分析菜品...",
+      "checkingDietary": "正在检查饮食限制...",
+      "translating": "正在翻译..."
+    },
+    "cancel": "取消",
+    "backHome": "返回首页"
+  },
+  "result": {
+    "title": "分析结果",
+    "originalText": "日文原文",
+    "confidence": {
+      "high": "置信度高",
+      "medium": "置信度中等",
+      "low": "置信度低 — 请核实"
+    },
+    "dishName": "菜品名称",
+    "pronunciation": "读音",
+    "description": "描述",
+    "ingredients": "主要食材",
+    "preparation": "烹饪方式",
+    "flavor": "口味特征",
+    "spiceLevel": "辣度",
+    "temperature": "上菜温度",
+    "price": "价格",
+    "dietary": "饮食适配性",
+    "allergens": "可能含有的过敏原",
+    "rawIngredients": "可能含有生食材",
+    "staffVerify": "请工作人员确认",
+    "addFavorite": "保存到收藏",
+    "viewOcr": "查看OCR文字",
+    "noItems": "未检测到菜单项目，请尝试使用更清晰的图片。",
+    "dietaryStatus": {
+      "likely-compatible": "可能适合",
+      "likely-incompatible": "可能不适合",
+      "uncertain": "不确定 — 请确认",
+      "unknown": "未知 — 请确认"
+    },
+    "allergenLikelihood": {
+      "high": "很可能含有",
+      "medium": "可能含有",
+      "low": "或许含有",
+      "unknown": "未知"
+    },
+    "spiceLevels": {
+      "none": "不辣",
+      "mild": "微辣",
+      "medium": "中辣",
+      "hot": "辣",
+      "very-hot": "非常辣",
+      "unknown": "未知"
+    },
+    "temperatures": {
+      "hot": "热菜",
+      "cold": "冷菜",
+      "room": "常温",
+      "unknown": "未知"
+    },
+    "aiEstimate": "AI估计",
+    "verifyWithStaff": "请务必向餐厅工作人员确认"
+  },
+  "dietary": {
+    "title": "饮食偏好",
+    "none": "无限制",
+    "vegetarian": "素食",
+    "vegan": "严格素食",
+    "halal": "清真友好",
+    "noPork": "不含猪肉",
+    "noBeef": "不含牛肉",
+    "noSeafood": "不含海鲜",
+    "noEgg": "不含鸡蛋",
+    "noDairy": "不含乳制品",
+    "noGluten": "不含麸质",
+    "noAlcohol": "不含酒精",
+    "other": "其他"
+  },
+  "allergens": {
+    "title": "过敏原",
+    "egg": "鸡蛋",
+    "milk": "牛奶 / 乳制品",
+    "wheat": "小麦",
+    "buckwheat": "荞麦",
+    "peanut": "花生",
+    "shrimp": "虾",
+    "crab": "螃蟹",
+    "walnut": "核桃",
+    "soy": "大豆",
+    "sesame": "芝麻",
+    "fish": "鱼类",
+    "shellfish": "贝类",
+    "treeNuts": "坚果",
+    "alcohol": "酒精",
+    "gelatin": "明胶",
+    "other": "其他"
+  },
+  "staffCard": {
+    "title": "出示给餐厅工作人员",
+    "subtitle": "请将此屏幕出示给工作人员",
+    "copyButton": "复制",
+    "shareButton": "分享",
+    "fullscreenButton": "全屏",
+    "speakButton": "朗读",
+    "copied": "已复制！"
+  },
+  "disclaimer": {
+    "title": "重要提示",
+    "text": "本服务提供的是AI生成的估计结果，不保证食材、食品安全或过敏原的缺失。如您有食物过敏或宗教饮食限制，请务必直接向餐厅工作人员确认。",
+    "allergyWarning": "如您有严重过敏症，请勿仅依赖本分析结果。",
+    "imagePrivacy": "请确认在此场所内允许拍照。"
+  },
+  "history": {
+    "title": "分析历史",
+    "empty": "暂无分析历史记录。",
+    "delete": "删除",
+    "deleteAll": "全部删除",
+    "storageNotice": "历史记录仅存储在本设备上。",
+    "retentionNotice": "历史记录将保留至手动删除为止。",
+    "confirmDeleteAll": "删除所有历史记录？此操作无法撤销。"
+  },
+  "favorites": {
+    "title": "收藏",
+    "empty": "暂无收藏内容。",
+    "remove": "删除",
+    "savedAt": "保存时间"
+  },
+  "ocr": {
+    "title": "识别到的文字",
+    "edit": "编辑文字",
+    "reanalyze": "重新分析",
+    "copyAll": "全部复制",
+    "translationTitle": "全文翻译"
+  },
+  "errors": {
+    "noJapanese": "未检测到日文文字，请尝试拍摄更清晰的日本菜单照片。",
+    "noDishes": "无法识别菜品，请尝试使用其他图片。",
+    "apiUnavailable": "分析服务暂时不可用，请稍后再试。",
+    "invalidResponse": "收到无效响应，请重试。",
+    "networkError": "网络连接错误，请检查您的网络连接。",
+    "timeout": "分析超时，请重试。",
+    "storageFull": "存储空间已满，请删除部分历史记录。",
+    "retry": "重试",
+    "chooseAnother": "选择其他图片"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "imageHandling": "图片处理",
+    "imageHandlingText": "图片仅用于分析目的发送至我们的服务器，处理完成后不予保留。",
+    "exifRemoval": "图片传输前将删除GPS/位置信息（EXIF）。",
+    "localData": "历史记录和收藏仅存储在本设备上。",
+    "noPersonalData": "我们不收集或存储个人信息。",
+    "photographyWarning": "在餐厅拍照前请先获得许可。"
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "dietary": "饮食偏好",
+    "allergens": "过敏原提醒",
+    "clearData": "清除所有数据",
+    "about": "关于"
+  },
+  "mock": {
+    "badge": "演示模式",
+    "notice": "未配置AI API，正在显示示例数据。"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "错误",
+    "close": "关闭",
+    "save": "保存",
+    "cancel": "取消",
+    "back": "返回",
+    "next": "下一步",
+    "done": "完成",
+    "yes": "是",
+    "no": "否",
+    "unknown": "未知",
+    "aiEstimate": "AI估计 — 不作保证"
+  }
+}

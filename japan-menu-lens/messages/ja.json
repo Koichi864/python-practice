@@ -1,0 +1,221 @@
+{
+  "app": {
+    "name": "Japan Menu Lens",
+    "tagline": "写真一枚で日本語メニューを理解。",
+    "description": "カメラを日本語メニューに向けるだけで、すぐに翻訳・食材・アレルゲン情報が表示されます。"
+  },
+  "nav": {
+    "home": "ホーム",
+    "history": "履歴",
+    "favorites": "お気に入り",
+    "settings": "設定",
+    "privacy": "プライバシー"
+  },
+  "home": {
+    "cameraButton": "写真を撮る",
+    "uploadButton": "ギャラリーから選ぶ",
+    "sampleButton": "サンプル画像で試す",
+    "dietarySettings": "食事制限を設定",
+    "safetyNotice": "安全に関するご注意",
+    "safetyNoticeText": "このアプリはAIによる推定のみを提供します。アレルギーや食事制限がある場合は、必ず飲食店スタッフに確認してください。",
+    "historyLink": "分析履歴を見る",
+    "recentAnalyses": "最近の分析"
+  },
+  "upload": {
+    "title": "メニューを選択または撮影",
+    "supportedFormats": "対応フォーマット: JPEG、PNG、WebP",
+    "maxSize": "最大ファイルサイズ: 8MB",
+    "retake": "撮り直す",
+    "rotate": "回転",
+    "analyze": "メニューを分析",
+    "preview": "画像プレビュー",
+    "errors": {
+      "noFile": "画像が選択されていません。写真を撮るか、画像を選んでください。",
+      "invalidFormat": "対応していないファイル形式です。JPEG、PNG、またはWebPをご使用ください。",
+      "tooLarge": "ファイルが大きすぎます。最大サイズは8MBです。",
+      "blurry": "画像がぼやけています。より鮮明な写真を試してください。",
+      "dark": "画像が暗すぎます。より明るい場所で試してください。"
+    }
+  },
+  "analysis": {
+    "steps": {
+      "validating": "画像を確認中...",
+      "reading": "日本語テキストを読み取り中...",
+      "analyzing": "料理を分析中...",
+      "checkingDietary": "食事制限を確認中...",
+      "translating": "翻訳中..."
+    },
+    "cancel": "キャンセル",
+    "backHome": "ホームに戻る"
+  },
+  "result": {
+    "title": "分析結果",
+    "originalText": "日本語原文",
+    "confidence": {
+      "high": "高精度",
+      "medium": "中精度",
+      "low": "低精度 — ご確認ください"
+    },
+    "dishName": "料理名",
+    "pronunciation": "読み方",
+    "description": "説明",
+    "ingredients": "主な食材",
+    "preparation": "調理方法",
+    "flavor": "味の特徴",
+    "spiceLevel": "辛さ",
+    "temperature": "提供温度",
+    "price": "価格",
+    "dietary": "食事制限との適合性",
+    "allergens": "アレルゲンの可能性",
+    "rawIngredients": "生の食材を含む可能性あり",
+    "staffVerify": "スタッフに確認",
+    "addFavorite": "お気に入りに保存",
+    "viewOcr": "OCRテキストを見る",
+    "noItems": "メニュー項目が検出されませんでした。より鮮明な画像でお試しください。",
+    "dietaryStatus": {
+      "likely-compatible": "おそらく適合",
+      "likely-incompatible": "おそらく非適合",
+      "uncertain": "不明 — 確認が必要",
+      "unknown": "不明 — 確認が必要"
+    },
+    "allergenLikelihood": {
+      "high": "含まれている可能性が高い",
+      "medium": "含まれている可能性あり",
+      "low": "含まれている可能性がある",
+      "unknown": "不明"
+    },
+    "spiceLevels": {
+      "none": "辛くない",
+      "mild": "少し辛い",
+      "medium": "中辛",
+      "hot": "辛い",
+      "very-hot": "非常に辛い",
+      "unknown": "不明"
+    },
+    "temperatures": {
+      "hot": "温かい料理",
+      "cold": "冷たい料理",
+      "room": "常温",
+      "unknown": "不明"
+    },
+    "aiEstimate": "AI推定",
+    "verifyWithStaff": "必ず飲食店スタッフに確認してください"
+  },
+  "dietary": {
+    "title": "食事の好み",
+    "none": "制限なし",
+    "vegetarian": "ベジタリアン",
+    "vegan": "ビーガン",
+    "halal": "ハラール対応",
+    "noPork": "豚肉なし",
+    "noBeef": "牛肉なし",
+    "noSeafood": "魚介類なし",
+    "noEgg": "卵なし",
+    "noDairy": "乳製品なし",
+    "noGluten": "グルテンなし",
+    "noAlcohol": "アルコールなし",
+    "other": "その他"
+  },
+  "allergens": {
+    "title": "アレルギー",
+    "egg": "卵",
+    "milk": "乳・乳製品",
+    "wheat": "小麦",
+    "buckwheat": "そば",
+    "peanut": "落花生",
+    "shrimp": "えび",
+    "crab": "かに",
+    "walnut": "くるみ",
+    "soy": "大豆",
+    "sesame": "ごま",
+    "fish": "魚",
+    "shellfish": "貝類",
+    "treeNuts": "ナッツ類",
+    "alcohol": "アルコール",
+    "gelatin": "ゼラチン",
+    "other": "その他"
+  },
+  "staffCard": {
+    "title": "スタッフに見せる",
+    "subtitle": "この画面をスタッフに見せてください",
+    "copyButton": "コピー",
+    "shareButton": "共有",
+    "fullscreenButton": "全画面",
+    "speakButton": "読み上げ",
+    "copied": "コピーしました！"
+  },
+  "disclaimer": {
+    "title": "重要なお知らせ",
+    "text": "本サービスはAIによる推定を提供するものであり、食材、食品の安全性、またはアレルゲンの不在を保証するものではありません。食物アレルギーや宗教的な食事制限がある場合は、必ず飲食店スタッフに直接確認してください。",
+    "allergyWarning": "重篤なアレルギーがある場合は、この分析だけに頼らないでください。",
+    "imagePrivacy": "この施設での撮影が許可されていることをご確認ください。"
+  },
+  "history": {
+    "title": "分析履歴",
+    "empty": "まだ分析履歴がありません。",
+    "delete": "削除",
+    "deleteAll": "すべて削除",
+    "storageNotice": "履歴はこのデバイスにのみ保存されます。",
+    "retentionNotice": "手動で削除されるまで履歴は保持されます。",
+    "confirmDeleteAll": "すべての履歴を削除しますか？この操作は元に戻せません。"
+  },
+  "favorites": {
+    "title": "お気に入り",
+    "empty": "まだお気に入りがありません。",
+    "remove": "削除",
+    "savedAt": "保存日時"
+  },
+  "ocr": {
+    "title": "検出されたテキスト",
+    "edit": "テキストを編集",
+    "reanalyze": "再分析",
+    "copyAll": "すべてコピー",
+    "translationTitle": "全文翻訳"
+  },
+  "errors": {
+    "noJapanese": "日本語テキストが検出されませんでした。日本語メニューのより鮮明な写真をお試しください。",
+    "noDishes": "料理を識別できませんでした。別の画像をお試しください。",
+    "apiUnavailable": "分析サービスが一時的に利用できません。後でもう一度お試しください。",
+    "invalidResponse": "無効な応答を受信しました。もう一度お試しください。",
+    "networkError": "ネットワーク接続エラーです。接続を確認してください。",
+    "timeout": "分析がタイムアウトしました。もう一度お試しください。",
+    "storageFull": "ストレージがいっぱいです。一部の履歴を削除してください。",
+    "retry": "再試行",
+    "chooseAnother": "別の画像を選ぶ"
+  },
+  "privacy": {
+    "title": "プライバシーポリシー",
+    "imageHandling": "画像の取り扱い",
+    "imageHandlingText": "画像は分析のためにのみサーバーに送信され、処理後は保存されません。",
+    "exifRemoval": "GPS/位置情報（EXIF）は送信前に画像から削除されます。",
+    "localData": "履歴とお気に入りはこのデバイスにのみ保存されます。",
+    "noPersonalData": "個人情報の収集・保存は行いません。",
+    "photographyWarning": "飲食店での撮影前に許可を得てください。"
+  },
+  "settings": {
+    "title": "設定",
+    "language": "言語",
+    "dietary": "食事の好み",
+    "allergens": "アレルゲンアラート",
+    "clearData": "すべてのデータを削除",
+    "about": "アプリについて"
+  },
+  "mock": {
+    "badge": "デモモード",
+    "notice": "AI APIが設定されていません。サンプルデータを表示しています。"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "close": "閉じる",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "back": "戻る",
+    "next": "次へ",
+    "done": "完了",
+    "yes": "はい",
+    "no": "いいえ",
+    "unknown": "不明",
+    "aiEstimate": "AI推定 — 保証なし"
+  }
+}
